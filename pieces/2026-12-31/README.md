@@ -1,6 +1,6 @@
 # Pieces for 2026-12-31
 
-_16 generative works, each seeded by date+index._
+_17 generative works, each seeded by date+index._
 
 - `01-chaos_game.svg`
 - `02-elementary_ca.svg`
@@ -18,3 +18,4 @@ _16 generative works, each seeded by date+index._
 - `14-elementary_ca.svg`
 - `15-maze.svg`
 - `16-flow_field.svg`
+- `17-circle_packing.svg`
